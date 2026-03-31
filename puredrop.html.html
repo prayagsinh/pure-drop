@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pure Drop - Premium Mineral Water</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}
+body{background:#0b1220;color:#fff;overflow-x:hidden}
+
+/* LOGO */
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:30px}
+.logo span{color:#6dd5ff;font-weight:700;font-size:20px}
+
+header{
+position:fixed;top:0;width:100%;padding:20px 60px;
+display:flex;justify-content:space-between;align-items:center;
+background:rgba(0,0,0,0.25);backdrop-filter:blur(12px);z-index:1000;
+}
+nav a{margin:0 15px;color:#fff;text-decoration:none;font-weight:500}
+.btn{background:#4facfe;color:#fff;padding:10px 20px;border-radius:25px;text-decoration:none;transition:.3s}
+.btn:hover{background:#00c6ff}
+
+.hero{
+height:100vh;display:flex;align-items:center;justify-content:space-between;
+padding:120px 60px 60px;
+background:linear-gradient(135deg,#001f4d,#0072ff);
+position:relative;overflow:hidden
+}
+
+/* WATER SPLASH EFFECT */
+.hero::before{
+content:"";position:absolute;width:600px;height:600px;
+background:radial-gradient(circle,#00c6ff,transparent 70%);
+opacity:.25;top:-100px;right:-100px;animation:float 6s infinite ease-in-out
+}
+@keyframes float{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(20px)}
+}
+
+.hero-text{max-width:550px;animation:fadeUp 1s ease}
+.hero-text h1{font-size:52px;margin-bottom:20px;line-height:1.2}
+.hero-text p{color:#d0e7ff;margin-bottom:25px}
+.hero img{width:320px;filter:drop-shadow(0 30px 40px rgba(0,0,0,0.6));animation:fadeUp 1.2s ease}
+
+@keyframes fadeUp{
+from{opacity:0;transform:translateY(40px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+.section{padding:80px 60px}
+.section h2{text-align:center;font-size:36px;margin-bottom:40px}
+
+.features{display:flex;justify-content:center;gap:30px;flex-wrap:wrap}
+.feature{
+background:rgba(255,255,255,0.05);
+padding:25px;border-radius:15px;width:250px;text-align:center;
+backdrop-filter:blur(10px);transition:.3s
+}
+.feature:hover{transform:translateY(-10px)}
+
+.products{display:flex;justify-content:center;gap:30px;flex-wrap:wrap}
+.card{
+background:linear-gradient(180deg,#0d1f3f,#0b1220);
+padding:20px;border-radius:20px;width:220px;text-align:center;
+box-shadow:0 20px 40px rgba(0,0,0,0.5);transition:.3s
+}
+.card:hover{transform:translateY(-10px)}
+.card img{width:120px;margin-bottom:15px}
+.card button{margin-top:10px;padding:8px 15px;border:none;border-radius:20px;background:#4facfe;color:#fff}
+
+.about{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.about-box{
+background:linear-gradient(135deg,#0d1f3f,#1a3b70);
+padding:30px;border-radius:20px;flex:1;min-width:300px
+}
+
+.contact{
+background:linear-gradient(135deg,#001f4d,#004e92);
+border-radius:20px;padding:40px;max-width:600px;margin:auto
+}
+.contact input,.contact textarea{
+width:100%;padding:12px;margin:10px 0;border:none;border-radius:10px
+}
+.contact button{padding:12px 20px;background:#4facfe;border:none;border-radius:25px;color:white}
+
+/* WHATSAPP FLOAT BUTTON */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;background:#25D366;
+color:white;padding:15px;border-radius:50%;font-size:20px;text-decoration:none
+}
+
+footer{text-align:center;padding:20px;background:#000;color:#777;margin-top:40px}
+
+@media(max-width:900px){
+.hero{flex-direction:column;text-align:center}
+.hero img{margin-top:30px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<svg viewBox="0 0 24 24" fill="#6dd5ff"><path d="M12 2C12 2 5 10 5 14a7 7 0 0014 0c0-4-7-12-7-12z"/></svg>
+<span>PURE DROP</span>
+</div>
+<nav>
+<a href="#">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+<a class="btn" href="#contact">Order Now</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h1>Pure, Refreshing <br> Mineral Water</h1>
+<p>Sourced from natural springs. Clean, healthy and refreshing hydration.</p>
+<a class="btn" href="#contact">Order Now</a>
+</div>
+<img src="pd3b.png" alt="Bottle">
+</section>
+
+<section class="section">
+<h2>Why Choose Pure Drop?</h2>
+<div class="features">
+<div class="feature">Safe & Pure</div>
+<div class="feature">Rich in Minerals</div>
+<div class="feature">Crisp & Refreshing</div>
+</div>
+</section>
+
+<section id="products" class="section">
+<h2>Our Products</h2>
+<div class="products">
+<div class="card"><img src="bottle.jpg"><h3>100ml</h3><button>View</button></div>
+<div class="card"><img src="bottle.jpg"><h3>500ml</h3><button>View</button></div>
+<div class="card"><img src="bottle.jpg"><h3>1L</h3><button>View</button></div>
+</div>
+</section>
+
+<section id="about" class="section about">
+<div class="about-box">
+<h2>About Us</h2>
+<p>Pure Drop offers premium mineral water sourced from nature with top purity standards.</p>
+</div>
+<div>
+<img src="bottle.jpg" width="200">
+</div>
+</section>
+
+<section id="contact" class="section">
+<div class="contact">
+<h2>Order / Contact</h2>
+<p>📞 +91 9099988959 | +91 9714000737</p>
+<p>📧 prayagsinhc@gmail.com</p>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Message"></textarea>
+<a class="btn" href="" target="_blank">Send Message</a>
+
+<br><br>
+<a class="btn" href="https://wa.me/919099988959" target="_blank">Order on WhatsApp</a>
+<br><br>
+</div>
+</section>
+
+<a href="https://wa.me/919099988959" class="whatsapp" target="_blank">💬</a>
+
+<footer>
+<p>© 2026 Pure Drop. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
